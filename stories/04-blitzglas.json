@@ -7,7 +7,8 @@
   "https://geology.utah.gov/fulgurites-when-lightning-strikes-sand-magic-is-formed",
   "https://www.guinnessworldrecords.com/world-records/66619-longest-excavated-fulgurite",
   "https://www.nature.com/articles/srep30586",
-  "https://futurezone.at/science/mineral-blitzeinschlag-baum-florida-cahpo3-fulgurit-matthew-pasek-university-of-south-florida/402415013"
+  "https://futurezone.at/science/mineral-blitzeinschlag-baum-florida-cahpo3-fulgurit-matthew-pasek-university-of-south-florida/402415013",
+  "https://standardebooks.org/ebooks/charles-darwin/the-voyage-of-the-beagle/text/chapter-3"
  ],
  "plan": [
   "Teil 1: Hohle, verzweigte Glasröhren im Sand; falsche Fährten Müll/Glashütte/Tiergänge; Auflösung: Blitz schmilzt Sand in < 1 s (heißer als Sonnenoberfläche) → Fulgurit (lat. fulgur = Blitz). Cliffhanger: Darwin fand sie in Südamerika.",
@@ -189,6 +190,186 @@
      "text": "Charles Darwin.",
      "key": "Darwin.",
      "say": "Sein Name: Charles Darwin.",
+     "motion": "pull",
+     "amount": 0.05,
+     "text_out": 0.5,
+     "xfade": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "yt_title": "Warum grub Darwin in Uruguay nach Glas? ⚡ Blitzglas Teil 2",
+   "description": "Vier Röhren aus Glas in den Dünen bei Maldonado, Uruguay: Der junge Charles Darwin gräbt sie auf der Reise der Beagle aus und beschreibt sie in seinem Reisebericht. Gemacht hat sie ein Blitz – Fulgurite. In den Dünen von Drigg in England reichte eine solche Röhre mindestens neun Meter tief. Teil 2 der Serie Blitzglas.\n\nHättest du drei Meter oder neun getippt? Schreib es in die Kommentare.\n\n#fulgurit #darwin #blitz #uruguay #steine #shorts",
+   "tags": [
+    "Fulgurit",
+    "Charles Darwin",
+    "Blitz",
+    "Blitzröhre",
+    "Uruguay",
+    "Maldonado",
+    "Steine",
+    "wahre Geschichte"
+   ],
+   "voice": "NBqeXKdZHweef6y0B67V",
+   "voice_model": "eleven_v4",
+   "shots": [
+    {
+     "img": {
+      "unsplash": "coastal sand dunes aerial"
+     },
+     "text": "Glas in Dünen?",
+     "key": "Glas",
+     "say": "Vier Röhren aus Glas, tief in den Dünen von Uruguay. Warum gräbt ein junger Forscher mit bloßen Händen danach?",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "sand dunes beach grass"
+     },
+     "text": "Maldonado.",
+     "key": "Darwin",
+     "say": "Er heißt Charles Darwin. Er ist vierundzwanzig und noch völlig unbekannt.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "tall ship sailing ocean"
+     },
+     "text": "Die Beagle.",
+     "key": "Beagle",
+     "say": "Sein Schiff, die Beagle, vermisst die Küste Südamerikas.",
+     "motion": "pan_l",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "lagoon sand dunes sea"
+     },
+     "text": "Lagune. Meer.",
+     "key": "Lagune",
+     "say": "Zwischen einer Lagune und dem Meer stößt er auf die Röhren.",
+     "motion": "push",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "sand dune shadow"
+     },
+     "text": "Fast senkrecht.",
+     "key": "senkrecht",
+     "say": "Sie stecken fast senkrecht im Sand. Er gräbt ihnen hinterher.",
+     "motion": "pan_d",
+     "amount": 0.05,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "glass texture macro"
+     },
+     "text": "Unter 1 mm.",
+     "key": "Millimeter",
+     "say": "Ihre Wände sind dünner als ein Millimeter. Innen glänzen sie wie poliertes Glas.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "lightning strike"
+     },
+     "text": "Ein Blitz.",
+     "key": "Blitz",
+     "say": "Kein Mensch hat sie gemacht. Darwin weiß: Das war ein Blitz.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "lightning storm night"
+     },
+     "text": "Sand wird Glas.",
+     "key": "schmilzt",
+     "say": "Der Blitz fährt in den Sand und schmilzt ihn entlang seines Weges zu Glas.",
+     "motion": "pan_u",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "sand texture close up"
+     },
+     "text": "Wie tief?",
+     "key": "tief",
+     "say": "Doch wie tief kann so ein Blitz in die Erde dringen?",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "england coast sand dunes"
+     },
+     "text": "Drigg, England.",
+     "key": "England",
+     "say": "Darwin kennt Berichte aus England. Aus den Dünen von Drigg.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "measuring tape"
+     },
+     "text": "3 m oder 9 m?",
+     "key": "Meter",
+     "say": "Was meinst du: Wie tief reichte die Röhre dort? Drei Meter? Oder neun?",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[curious]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "deep sand pit excavation"
+     },
+     "text": "Über 9 Meter!",
+     "key": "neun",
+     "say": "Mindestens neun Meter tief. Höher als ein dreistöckiges Haus.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "unsplash": "florida beach dunes"
+     },
+     "text": "Folgen für Teil 3",
+     "key": "Florida",
+     "say": "Gut hundertsechzig Jahre später graben Forscher in Florida.",
+     "motion": "pan_l",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[whispers]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "same_as": 0
+     },
+     "text": "Ein Rekord.",
+     "key": "Rekord",
+     "say": "Und finden einen Rekord.",
      "motion": "pull",
      "amount": 0.05,
      "text_out": 0.5,
