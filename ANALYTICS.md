@@ -20,6 +20,7 @@ Quelle: eigene Abrufe + YouTube-Retention-Report 29.10. (erste 16 h: T5 411 Aufr
 - Moldavit 5 („Warum ist diese Stadt voller Diamanten? ☄️“) 373 Aufrufe nach 3 Tagen (Teil 4: 554, Teil 3: 208) → zweiter Spätteil in Folge stark: Orts-Rätsel mit überraschendem Superlativ trägt auch Teil 5; Serie Moldavit insgesamt ~1.690 Aufrufe = beste Serie.
 - YouTube-Analyse 28.11.: Moldavit 2 = 47,8 % Dranbleiben (bester Wert; Hook: großes Bild + konkrete Zahl + Ort + Wer-Frage im ersten Satz: „Ein riesiger Kreis, vierundzwanzig Kilometer breit, mitten in Bayern. Wer hat ihn gezogen?“), Donnerstein 2 = 35,6 %. Wiederkehrende Zuschauer 12 → 54 (+350 %), Abonnenten aber nur +4 → Serienzuschauer werden noch nicht zu Abonnenten.
 - Blitzglas 1 („Wer vergräbt Glasröhren im Sand? ⚡“) 183 Aufrufe nach 3 Tagen = doppelt so viel wie Moldavit 1 (85) → Rätsel-Frage mit Wer + sichtbarem Objekt trägt auch Serienstarts; Moldavit-2-Niveau (446) aber nicht erreicht → konkreter Ort + Zahl im Titel fehlt noch.
+- Blitzglas 2 („Warum grub Darwin in Uruguay nach Glas? ⚡“) 254 Aufrufe/6 Likes nach 3 Tagen > Teil 1 (183) → berühmte Person + konkreter Ort im Titel hebt Teil 2 über den Start; Likes so hoch wie nie.
 - Datenbasis noch klein – Tendenzen, keine festen Regeln.
 
 ## Verlauf (Stand-Abrufe)
@@ -68,3 +69,6 @@ Quelle: eigene Abrufe + YouTube-Retention-Report 29.10. (erste 16 h: T5 411 Aufr
 | 2026-12-01 | Moldavit 4 | 56 s | 559 | 5 | 1 |
 | 2026-12-01 | Moldavit 5 | 53 s | 377 | 4 | 1 |
 | 2026-12-01 | Blitzglas 1 | 53 s | 183 (3 Tage) | 2 | 1 |
+| 2026-12-04 | Moldavit 5 | 53 s | 377 | 4 | 1 |
+| 2026-12-04 | Blitzglas 1 | 53 s | 183 | 2 | 1 |
+| 2026-12-04 | Blitzglas 2 | 63 s | 254 (3 Tage) | 6 | 1 |
