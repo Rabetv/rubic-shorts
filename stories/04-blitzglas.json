@@ -8,7 +8,8 @@
   "https://www.guinnessworldrecords.com/world-records/66619-longest-excavated-fulgurite",
   "https://www.nature.com/articles/srep30586",
   "https://futurezone.at/science/mineral-blitzeinschlag-baum-florida-cahpo3-fulgurit-matthew-pasek-university-of-south-florida/402415013",
-  "https://standardebooks.org/ebooks/charles-darwin/the-voyage-of-the-beagle/text/chapter-3"
+  "https://standardebooks.org/ebooks/charles-darwin/the-voyage-of-the-beagle/text/chapter-3",
+  "https://archive.news.ufl.edu/articles/1997/05/experts-from-uf-dig-up-worlds-longest-solidified-lightning-bolt.html"
  ],
  "plan": [
   "Teil 1: Hohle, verzweigte Glasröhren im Sand; falsche Fährten Müll/Glashütte/Tiergänge; Auflösung: Blitz schmilzt Sand in < 1 s (heißer als Sonnenoberfläche) → Fulgurit (lat. fulgur = Blitz). Cliffhanger: Darwin fand sie in Südamerika.",
@@ -370,6 +371,184 @@
      "text": "Ein Rekord.",
      "key": "Rekord",
      "say": "Und finden einen Rekord.",
+     "motion": "pull",
+     "amount": 0.05,
+     "text_out": 0.5,
+     "xfade": true
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "yt_title": "Warum liegt ein 5-Meter-Blitz unter Florida? ⚡ Blitzglas Teil 3",
+   "description": "Im Norden Floridas schlägt ein Blitz in den Sand und schmilzt eine Glasröhre tief in die Erde. Forscher der University of Florida graben sie in mühsamer Handarbeit aus: zwei Äste, fast fünf und rund 5,2 Meter lang – der längste je ausgegrabene Fulgurit (Guinness-Weltrekord). Teil 3 der Serie Blitzglas.\n\nWürde dieses Glas einen normalen Spatenstich überleben – ja oder nein? Schreib es in die Kommentare.\n\n#fulgurit #blitz #florida #weltrekord #steine #shorts",
+   "tags": [
+    "Fulgurit",
+    "Blitz",
+    "Blitzröhre",
+    "Florida",
+    "Weltrekord",
+    "Camp Blanding",
+    "Steine",
+    "wahre Geschichte"
+   ],
+   "voice": "NBqeXKdZHweef6y0B67V",
+   "voice_model": "eleven_v4",
+   "shots": [
+    {
+     "img": {
+      "unsplash": "lightning bolt ground strike"
+     },
+     "text": "5 m Blitz?",
+     "key": "Glas",
+     "say": "Ein Blitz aus Glas, über fünf Meter lang, vergraben im Sand von Florida. Wer holt ihn heraus?",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "florida pine forest"
+     },
+     "text": "Florida.",
+     "key": "Florida",
+     "say": "Auf einem Gelände im Norden Floridas schlägt ein Blitz in den Boden.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "sand surface close up"
+     },
+     "text": "Fast nichts.",
+     "key": "nichts",
+     "say": "Oben sieht man fast nichts.",
+     "motion": "pan_d",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "lightning storm night"
+     },
+     "text": "Glas im Boden.",
+     "key": "geschmolzen",
+     "say": "Darunter aber hat er den Sand zu Glas geschmolzen, tief in die Erde.",
+     "motion": "push",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "excavation trench sand"
+     },
+     "text": "Ausgraben?",
+     "key": "bergen",
+     "say": "Forscher der Universität von Florida wollen die Röhre ganz bergen.",
+     "motion": "pan_l",
+     "amount": 0.05,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "broken glass shards"
+     },
+     "text": "Hauchdünn.",
+     "key": "dünn",
+     "say": "Das Problem: Die Wände sind hauchdünn. Ein falscher Stich, und alles zerbricht.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[nervous]"
+    },
+    {
+     "img": {
+      "unsplash": "brush on sand close up"
+     },
+     "text": "Stück für Stück.",
+     "key": "Kunst",
+     "say": "Ein Experte gräbt Stück für Stück. Der Projektleiter nennt das: Kunst.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "deep sand pit"
+     },
+     "text": "Zwei Äste.",
+     "key": "tiefer",
+     "say": "Die Röhre teilt sich. Zwei Äste, immer tiefer.",
+     "motion": "pan_d",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "shovel in sand"
+     },
+     "text": "Ja oder nein?",
+     "key": "Spatenstich",
+     "say": "Was meinst du: Würde dieses Glas einen normalen Spatenstich überleben?",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[curious]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "cracked glass"
+     },
+     "text": "Niemals.",
+     "key": "zerstören",
+     "say": "Nein. Ein Laie, sagt der Forscher, würde es zerstören.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "measuring tape"
+     },
+     "text": "Fast 5 Meter.",
+     "key": "Meter",
+     "say": "Am Ende misst der erste Ast fast fünf Meter.",
+     "motion": "pan_l",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "tall pine trees sky"
+     },
+     "text": "5,2 Meter!",
+     "key": "Weltrekord",
+     "say": "Der zweite: fünf Meter zwanzig. Weltrekord.",
+     "motion": "pan_u",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "unsplash": "rocket launch night"
+     },
+     "text": "Folgen für Teil 4",
+     "key": "Raketen",
+     "say": "Und auf genau diesem Gelände schießen Forscher Raketen in Gewitter.",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[whispers]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "same_as": 0
+     },
+     "text": "Warum?",
+     "key": "bestellen",
+     "say": "Sie wollen Blitze bestellen.",
      "motion": "pull",
      "amount": 0.05,
      "text_out": 0.5,
