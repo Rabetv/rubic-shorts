@@ -21,6 +21,7 @@ Quelle: eigene Abrufe + YouTube-Retention-Report 29.10. (erste 16 h: T5 411 Aufr
 - YouTube-Analyse 28.11.: Moldavit 2 = 47,8 % Dranbleiben (bester Wert; Hook: großes Bild + konkrete Zahl + Ort + Wer-Frage im ersten Satz: „Ein riesiger Kreis, vierundzwanzig Kilometer breit, mitten in Bayern. Wer hat ihn gezogen?“), Donnerstein 2 = 35,6 %. Wiederkehrende Zuschauer 12 → 54 (+350 %), Abonnenten aber nur +4 → Serienzuschauer werden noch nicht zu Abonnenten.
 - Blitzglas 1 („Wer vergräbt Glasröhren im Sand? ⚡“) 183 Aufrufe nach 3 Tagen = doppelt so viel wie Moldavit 1 (85) → Rätsel-Frage mit Wer + sichtbarem Objekt trägt auch Serienstarts; Moldavit-2-Niveau (446) aber nicht erreicht → konkreter Ort + Zahl im Titel fehlt noch.
 - Blitzglas 2 („Warum grub Darwin in Uruguay nach Glas? ⚡“) 254 Aufrufe/6 Likes nach 3 Tagen > Teil 1 (183) → berühmte Person + konkreter Ort im Titel hebt Teil 2 über den Start; Likes so hoch wie nie.
+- YouTube-Blog (CEO-Brief 21.01.2026, https://blog.youtube/inside-youtube/the-future-of-youtube-2026/): YouTube baut Systeme gegen wiederholende Inhalte geringer Qualität aus → Serienteile nicht nach Schablone bauen; Bildbeiträge sollen 2026 in den Shorts-Feed kommen (Bildposts der Steine testen, sobald verfügbar); Auto-Synchronisation wird viel genutzt (in YouTube Studio prüfen, ob für den Kanal aktiv).
 - Datenbasis noch klein – Tendenzen, keine festen Regeln.
 
 ## Verlauf (Stand-Abrufe)
