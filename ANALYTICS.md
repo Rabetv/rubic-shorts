@@ -25,6 +25,7 @@ Quelle: eigene Abrufe + YouTube-Retention-Report 29.10. (erste 16 h: T5 411 Aufr
 - YouTube-Analyse 06.12. (08.11.–05.12.): 3.634 Aufrufe, 1.510 engagierte Aufrufe (+55 %), Wiedergabezeit 16,4 h (+98 %), Ø 0:36 (vorher 0:27), Dranbleiben 47,1 % (vorher 31,9 %). Shorts-Feed 83 %, YouTube-Suche 11 % → Suchbegriffe (Ort, Phänomen) in Titel/Tags lohnen. Achtung: YouTube zählt Aufrufe seit 16.11. anders.
 - Blitzglas 3 („Warum liegt ein 5-Meter-Blitz unter Florida? ⚡“) 735 Aufrufe, Ø 0:47 = 76,5 % angesehen, bester Short bisher, trotz Teil 3 und 61 s → Hook-Muster Zahl + Ort + Wer-Frage („Ein Blitz aus Glas, über fünf Meter lang, vergraben im Sand von Florida. Wer holt ihn heraus?“) bestätigt; Länge bis ~65 s unschädlich, wenn die Spannung trägt.
 - Abos bleiben das Problem: 1.083 neue Zuschauer, nur 17 wiederkehrend, +5 Abos (Abo-Bildtext seit 28.11. ohne Wirkung) → Test ab Teil 4 Blitzglas: kurzer gesprochener Abo-Hinweis in der Mitte nach einer Enthüllung (nicht am Ende). Nach 2–3 Teilen Dranbleiben + Abos vergleichen; sinkt das Dranbleiben deutlich, wieder streichen.
+- YouTube-Kreativ-Feedback 06.12.: Blitzglas 3 Frage-Shot (0:39–0:45) Abfall 73,5 % → 56,6 % (statisches Bild + Pause) → Frage kürzer, Pause 0,3 s, Bildschnitt. Moldavit 4 Start mit abstraktem Globus + anderem Bildtext als die gesprochene Frage → steiler Abfall bis Sek. 8. Wörtliche Bilder und einfache Karten-/Tiefengrafiken statt abstrakter Renders.
 - Datenbasis noch klein – Tendenzen, keine festen Regeln.
 
 ## Verlauf (Stand-Abrufe)

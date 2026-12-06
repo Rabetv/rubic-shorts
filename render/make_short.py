@@ -8,6 +8,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, os.path.dirname(__file__))
 import fetch
+import diagram
 
 W, H, FPS = 1080, 1920, 30
 SC = 1.5                                   # Supersampling der Basisbilder
@@ -445,6 +446,14 @@ def render(story_path, part_no, out_mp4, used_ids=None):
         if "sketch" in img:
             bases.append(grade(sketch_volcano()))
             continue
+        if "diagram" in img:                                    # Erklär-Grafik (Tiefe, Strecke)
+            bg = None
+            if img.get("bg"):
+                p, meta = fetch.fetch(img["bg"], used); used.add(meta["id"]); credits.append(meta)
+                bg = cover(Image.open(p))
+            bases.append(diagram.render(img, BW, BH, SC, bg))
+            print(f"[{i+1}/{len(shots)}] diagram {img['diagram']}", flush=True)
+            continue
         path, meta = fetch.fetch(img, used)
         used.add(meta["id"])
         credits.append(meta)
@@ -488,13 +497,18 @@ def render(story_path, part_no, out_mp4, used_ids=None):
     # B-Roll: lange Shots auf einem Wortanfang nahe der Mitte teilen, zweites Bild zur selben Suche
     split, bases2 = {}, {}
     for i, s in enumerate(shots):
-        if durs[i] < SPLIT_MIN or s.get("no_split") or "same_as" in s["img"] or "sketch" in s["img"]:
+        if durs[i] < SPLIT_MIN or s.get("no_split") or "same_as" in s["img"] or "sketch" in s["img"] \
+                or ("diagram" in s["img"] and not s.get("img2")):
             continue
         cand = [w[2] - starts[i] for w in words if w[1] == i and 1.1 < w[2] - starts[i] < durs[i] - 1.0]
         if not cand:
             continue
         st_ = min(cand, key=lambda x: abs(x - durs[i] * 0.5))
         spec = s.get("img2") or s["img"]
+        if "diagram" in spec:                                   # Schnitt vom Foto auf die Grafik
+            bases2[i] = diagram.render(spec, BW, BH, SC)
+            split[i] = st_
+            continue
         try:
             path, meta = fetch.fetch(spec, used)
         except Exception as e:
