@@ -9,7 +9,9 @@
   "https://www.nature.com/articles/srep30586",
   "https://futurezone.at/science/mineral-blitzeinschlag-baum-florida-cahpo3-fulgurit-matthew-pasek-university-of-south-florida/402415013",
   "https://standardebooks.org/ebooks/charles-darwin/the-voyage-of-the-beagle/text/chapter-3",
-  "https://archive.news.ufl.edu/articles/1997/05/experts-from-uf-dig-up-worlds-longest-solidified-lightning-bolt.html"
+  "https://archive.news.ufl.edu/articles/1997/05/experts-from-uf-dig-up-worlds-longest-solidified-lightning-bolt.html",
+  "https://research.ufl.edu/publications/explore/v03n2/lightning.html",
+  "https://cabinetmagazine.org/issues/3/conley_najafi_uman.php"
  ],
  "plan": [
   "Teil 1: Hohle, verzweigte Glasröhren im Sand; falsche Fährten Müll/Glashütte/Tiergänge; Auflösung: Blitz schmilzt Sand in < 1 s (heißer als Sonnenoberfläche) → Fulgurit (lat. fulgur = Blitz). Cliffhanger: Darwin fand sie in Südamerika.",
@@ -549,6 +551,191 @@
      "text": "Warum?",
      "key": "bestellen",
      "say": "Sie wollen Blitze bestellen.",
+     "motion": "pull",
+     "amount": 0.05,
+     "text_out": 0.5,
+     "xfade": true
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "yt_title": "Warum schießt Florida Raketen in Gewitter? ⚡ Blitzglas Teil 4",
+   "description": "Auf dem Militärgelände Camp Blanding im Norden Floridas schießen Forscher der University of Florida kleine Raketen mit dünnem Draht rund 730 Meter hoch in Gewitterwolken – und der Blitz folgt dem Draht zum Boden. So entstand dort sogar Fulgurit nach Plan: Blitzglas in Rohren voller Sand und Mineralen. Teil 4 der Serie Blitzglas.\n\nWas schätzt du: Trifft jede Rakete einen Blitz? Schreib deine Schätzung in die Kommentare.\n\n#fulgurit #blitz #florida #gewitter #steine #shorts",
+   "tags": [
+    "Fulgurit",
+    "Blitz",
+    "Raketen",
+    "getriggerter Blitz",
+    "Camp Blanding",
+    "Florida",
+    "Gewitter",
+    "Steine"
+   ],
+   "voice": "NBqeXKdZHweef6y0B67V",
+   "voice_model": "eleven_v4",
+   "shots": [
+    {
+     "img": {
+      "unsplash": "rocket launch night"
+     },
+     "text": "Raketen ins Gewitter?",
+     "key": "Raketen",
+     "say": "Über siebenhundert Meter hoch, mitten ins Gewitter: Forscher schießen Raketen in die Wolken. Warum?",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "fulgurite"
+     },
+     "text": "Fulgurit",
+     "key": "Fulgurit",
+     "say": "Sie wollen Fulgurit. Glas, das nur ein Blitz machen kann.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "storm clouds over field"
+     },
+     "text": "Camp Blanding",
+     "key": "Wetter",
+     "say": "Auf einem Militärgelände in Florida warten sie auf das Wetter, vor dem alle fliehen.",
+     "motion": "pan_l",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "copper wire spool"
+     },
+     "text": "Hauchdünner Draht",
+     "key": "Draht",
+     "say": "An jeder Rakete hängt ein hauchdünner Draht, bis hinauf in die Wolke.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "diagram": "route",
+      "from": "Startrampe",
+      "to": "Gewitterwolke",
+      "dist": "rund 730 m",
+      "a_xy": [
+       540,
+       1550
+      ],
+      "b_xy": [
+       540,
+       520
+      ],
+      "bg": {
+       "unsplash": "dark thunderstorm clouds"
+      }
+     },
+     "text": "730 Meter",
+     "key": "Bahn",
+     "say": "Rund siebenhundertdreißig Meter Draht. Eine Bahn, direkt zum Boden.",
+     "motion": "pan_u",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[mysterious]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "lightning strike ground"
+     },
+     "text": "Blitz!",
+     "key": "folgt",
+     "say": "Und der Blitz folgt ihm. Genau zu den Forschern.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "unsplash": "lightning bolt night sky"
+     },
+     "text": "Blitz auf Bestellung",
+     "key": "Rubic",
+     "say": "Blitz auf Bestellung. Folge Rubic, sonst verpasst du, was er hinterlässt.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "plastic pipes"
+     },
+     "text": "Rohre voller Sand",
+     "key": "Rohre",
+     "say": "Ein Team füllt Rohre mit Sand und fädelt einen Draht hindurch.",
+     "motion": "pan_l",
+     "amount": 0.05,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "melted glass close up"
+     },
+     "text": "Glas nach Plan",
+     "key": "Glas",
+     "say": "Der Blitz jagt hindurch. Danach: Blitzglas, gemacht nach Plan.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "unsplash": "rocket launch"
+     },
+     "text": "Jede Rakete?",
+     "key": "schätzt",
+     "say": "Was schätzt du: Trifft jede Rakete einen Blitz?",
+     "motion": "push",
+     "amount": 0.05,
+     "pause": 0.3,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "lightning storm night"
+     },
+     "text": "35 von 80",
+     "key": "Treffer",
+     "say": "Nein. In einem guten Sommer: achtzig Raketen, nur fünfunddreißig Blitze.",
+     "motion": "pan_d",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "glass macro texture"
+     },
+     "text": "Folgen für Teil 5",
+     "key": "seltsamer",
+     "say": "Doch in manchem Blitzglas steckt etwas viel Seltsameres.",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[whispers]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "same_as": 0
+     },
+     "text": "Aus dem All?",
+     "key": "Meteoriten",
+     "say": "Ein Stoff, den man sonst nur aus Meteoriten kennt.",
      "motion": "pull",
      "amount": 0.05,
      "text_out": 0.5,
