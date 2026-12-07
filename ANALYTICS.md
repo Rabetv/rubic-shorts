@@ -27,6 +27,7 @@ Quelle: eigene Abrufe + YouTube-Retention-Report 29.10. (erste 16 h: T5 411 Aufr
 - Abos bleiben das Problem: 1.083 neue Zuschauer, nur 17 wiederkehrend, +5 Abos (Abo-Bildtext seit 28.11. ohne Wirkung) → Test ab Teil 4 Blitzglas: kurzer gesprochener Abo-Hinweis in der Mitte nach einer Enthüllung (nicht am Ende). Nach 2–3 Teilen Dranbleiben + Abos vergleichen; sinkt das Dranbleiben deutlich, wieder streichen.
 - YouTube-Kreativ-Feedback 06.12.: Blitzglas 3 Frage-Shot (0:39–0:45) Abfall 73,5 % → 56,6 % (statisches Bild + Pause) → Frage kürzer, Pause 0,3 s, Bildschnitt. Moldavit 4 Start mit abstraktem Globus + anderem Bildtext als die gesprochene Frage → steiler Abfall bis Sek. 8. Wörtliche Bilder und einfache Karten-/Tiefengrafiken statt abstrakter Renders.
 - YouTube-Wachstumshinweise 06.12.: 24-h-Aufrufe Blitzglas 3 = 705 (78,5 % angesehen) vs. Teil 1 = 136; Moldavit 4 = 545 vs. Teil 1 = 69 → Serienstarts schwach, Teil 1 braucht das stärkste Rätsel. Dranbleiben: Donnerstein 5 57,0 %, Blitzglas 2 53,9 %. Relative Wiedergabedauer zählt am meisten → 50–60 s. Suche 11 %: Stein-/Phänomen-Namen sprechen, zeigen, in den Titel. 98,5 % neue Zuschauer; Tempo 2–3 Shorts/Woche passt.
+- Blitzglas 3 (746 Aufrufe/9 Likes nach 3 Tagen, Rekord) sättigt wie üblich nach ~2 Tagen (735 → 746); Muster Zahl + Ort + Frage im Titel bleibt das stärkste. Blitzglas-Serie ~1.180 Aufrufe nach 3 Teilen (Moldavit nach 3 Teilen: ~770).
 - Datenbasis noch klein – Tendenzen, keine festen Regeln.
 
 ## Verlauf (Stand-Abrufe)
@@ -78,3 +79,6 @@ Quelle: eigene Abrufe + YouTube-Retention-Report 29.10. (erste 16 h: T5 411 Aufr
 | 2026-12-04 | Moldavit 5 | 53 s | 377 | 4 | 1 |
 | 2026-12-04 | Blitzglas 1 | 53 s | 183 | 2 | 1 |
 | 2026-12-04 | Blitzglas 2 | 63 s | 254 (3 Tage) | 6 | 1 |
+| 2026-12-07 | Blitzglas 1 | 53 s | 184 | 2 | 1 |
+| 2026-12-07 | Blitzglas 2 | 63 s | 251 | 6 | 1 |
+| 2026-12-07 | Blitzglas 3 | 62 s | 746 (3 Tage) | 9 | 1 |
