@@ -11,7 +11,10 @@
   "https://standardebooks.org/ebooks/charles-darwin/the-voyage-of-the-beagle/text/chapter-3",
   "https://archive.news.ufl.edu/articles/1997/05/experts-from-uf-dig-up-worlds-longest-solidified-lightning-bolt.html",
   "https://research.ufl.edu/publications/explore/v03n2/lightning.html",
-  "https://cabinetmagazine.org/issues/3/conley_najafi_uman.php"
+  "https://cabinetmagazine.org/issues/3/conley_najafi_uman.php",
+  "https://www.npr.org/2021/03/16/977769884/how-a-building-block-of-life-got-created-in-a-flash",
+  "https://www.smithsonianmag.com/science-nature/ancient-lightning-may-have-sparked-life-earth-180977248/",
+  "https://www.nature.com/articles/s41467-021-21849-2"
  ],
  "plan": [
   "Teil 1: Hohle, verzweigte Glasröhren im Sand; falsche Fährten Müll/Glashütte/Tiergänge; Auflösung: Blitz schmilzt Sand in < 1 s (heißer als Sonnenoberfläche) → Fulgurit (lat. fulgur = Blitz). Cliffhanger: Darwin fand sie in Südamerika.",
@@ -736,6 +739,188 @@
      "text": "Aus dem All?",
      "key": "Meteoriten",
      "say": "Ein Stoff, den man sonst nur aus Meteoriten kennt.",
+     "motion": "pull",
+     "amount": 0.05,
+     "text_out": 0.5,
+     "xfade": true
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "yt_title": "Warum steckt Meteoriten-Stoff in einem Garten? ⚡ Blitzglas Teil 5",
+   "description": "2016 in Glen Ellyn, Illinois: Ein Blitz schmilzt Erde zu Glas. Im Fulgurit finden Forscher Schreibersit – ein Phosphor-Mineral, das man sonst fast nur aus Meteoriten kennt. Bei bis zu fünf Milliarden Blitzen pro Jahr auf der jungen Erde lieferten Blitze wohl ähnlich viel davon wie Meteoriten (Hess et al., Nature Communications 2021). Teil 5 und Finale der Serie Blitzglas.\n\nWas meinst du: Kam der Phosphor fürs Leben aus dem All – oder vom Blitz? Schreib es in die Kommentare.\n\n#fulgurit #blitz #schreibersit #ursprungdeslebens #steine #shorts",
+   "tags": [
+    "Fulgurit",
+    "Schreibersit",
+    "Blitz",
+    "Phosphor",
+    "Ursprung des Lebens",
+    "Meteorit",
+    "Illinois",
+    "Steine"
+   ],
+   "voice": "NBqeXKdZHweef6y0B67V",
+   "voice_model": "eleven_v4",
+   "shots": [
+    {
+     "img": {
+      "unsplash": "iron meteorite"
+     },
+     "text": "Meteorit im Garten?",
+     "key": "Garten",
+     "say": "Ein Stoff aus Meteoriten, mitten in einem Garten in Illinois. Wie kam er dorthin?",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "hole in grass lawn"
+     },
+     "text": "Loch im Rasen",
+     "key": "Rasen",
+     "say": "Ein Einschlag, ein verbranntes Loch im Rasen. Die Familie ist sicher: ein Meteorit.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "glass tube sand"
+     },
+     "text": "Glas im Boden",
+     "key": "Glas",
+     "say": "Doch im Boden steckt kein Stein. Sondern eine Röhre aus Glas.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "unsplash": "lightning strike ground"
+     },
+     "text": "Fulgurit",
+     "key": "Fulgurit",
+     "say": "Fulgurit. Ein Blitz hatte die Erde zu Glas geschmolzen.",
+     "motion": "pan_l",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "metallic beads macro"
+     },
+     "text": "Winzige Kügelchen",
+     "key": "Kügelchen",
+     "say": "Forscher sägen es auf. Darin: winzige, metallisch glänzende Kügelchen.",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "iron meteorite slice"
+     },
+     "text": "Schreibersit",
+     "key": "Schreibersit",
+     "say": "Schreibersit. Ein Mineral, das man sonst fast nur aus Meteoriten kennt.",
+     "motion": "pan_u",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "lightning bolt night sky"
+     },
+     "text": "Warum wichtig?",
+     "key": "Rubic",
+     "say": "Folge Rubic, sonst verpasst du, warum das so wichtig ist.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "volcanic rocks landscape"
+     },
+     "text": "Phosphor",
+     "key": "Phosphor",
+     "say": "Jedes Lebewesen braucht Phosphor. Doch auf der jungen Erde steckte er fest im Gestein.",
+     "motion": "pan_l",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "rain drops on rock"
+     },
+     "text": "Wasser löst ihn",
+     "key": "nass",
+     "say": "Schreibersit gibt ihn frei, sobald er nass wird.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "thunderstorm multiple lightning"
+     },
+     "text": "5 Milliarden Blitze",
+     "key": "Milliarden",
+     "say": "Und die junge Erde traf es mit bis zu fünf Milliarden Blitzen. Jedes Jahr.",
+     "motion": "pan_d",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "unsplash": "meteor shower night"
+     },
+     "text": "All oder Blitz?",
+     "key": "meinst",
+     "say": "Was meinst du: Kam der Phosphor aus dem All – oder vom Blitz?",
+     "motion": "push",
+     "amount": 0.05,
+     "pause": 0.3,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "lightning over sea"
+     },
+     "text": "Beides!",
+     "key": "ähnlich",
+     "say": "Beides. Blitze lieferten wohl ähnlich viel wie Meteoriten.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "crystal cave"
+     },
+     "text": "Folgen für die neue Serie",
+     "key": "Mexiko",
+     "say": "Doch tief unter Mexiko wartet ein noch größeres Rätsel.",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[whispers]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "same_as": 0
+     },
+     "text": "Riesenkristalle?",
+     "key": "Kristalle",
+     "say": "Kristalle, länger als ein Bus. In einer Höhle, in der niemand lange überlebt.",
      "motion": "pull",
      "amount": 0.05,
      "text_out": 0.5,
