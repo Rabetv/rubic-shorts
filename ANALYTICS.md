@@ -82,3 +82,6 @@ Quelle: eigene Abrufe + YouTube-Retention-Report 29.10. (erste 16 h: T5 411 Aufr
 | 2026-12-07 | Blitzglas 1 | 53 s | 184 | 2 | 1 |
 | 2026-12-07 | Blitzglas 2 | 63 s | 251 | 6 | 1 |
 | 2026-12-07 | Blitzglas 3 | 62 s | 746 (3 Tage) | 9 | 1 |
+| 2026-12-10 | Blitzglas 2 | 63 s | 254 | 6 | 1 |
+| 2026-12-10 | Blitzglas 3 | 62 s | 753 | 9 | 1 |
+| 2026-12-10 | Blitzglas 4 | – | (noch nicht ≥ 2 Tage öffentlich/gelistet) | – | – |
