@@ -29,6 +29,7 @@ Quelle: eigene Abrufe + YouTube-Retention-Report 29.10. (erste 16 h: T5 411 Aufr
 - YouTube-Wachstumshinweise 06.12.: 24-h-Aufrufe Blitzglas 3 = 705 (78,5 % angesehen) vs. Teil 1 = 136; Moldavit 4 = 545 vs. Teil 1 = 69 → Serienstarts schwach, Teil 1 braucht das stärkste Rätsel. Dranbleiben: Donnerstein 5 57,0 %, Blitzglas 2 53,9 %. Relative Wiedergabedauer zählt am meisten → 50–60 s. Suche 11 %: Stein-/Phänomen-Namen sprechen, zeigen, in den Titel. 98,5 % neue Zuschauer; Tempo 2–3 Shorts/Woche passt.
 - Blitzglas 3 (746 Aufrufe/9 Likes nach 3 Tagen, Rekord) sättigt wie üblich nach ~2 Tagen (735 → 746); Muster Zahl + Ort + Frage im Titel bleibt das stärkste. Blitzglas-Serie ~1.180 Aufrufe nach 3 Teilen (Moldavit nach 3 Teilen: ~770).
 - 10.12.: Blitzglas 3 bei 753 (gesättigt). Blitzglas 4 (geplant 07.12.) taucht in vidIQ nicht als öffentlicher Short auf → Veröffentlichung in Metricool/YouTube Studio prüfen; Abo-Test-Bewertung erst, wenn Teil 4 Daten hat.
+- YouTube-Analyse Blitzglas 5 (12.12., erste 38 h): 144 Aufrufe (typisch 190–400), 49 engagierte, Dranbleiben 35,0 % (typisch 40–46 %), Ø 33 s = 54,1 % (normal), 1 Like. Abfall 100 % → 83 % bei 0:05–0:06 (Übergang Hook → Story); Mitte 0:08–0:30 stabil (77 → 69 %); stärkster Abfall 0:30–0:34 (69 → 40 %) direkt nach gesprochenem „Folge Rubic …“ → Abo-Test gestrichen. Bilder (Sanduhr, Strommasten, Perle an Schnur) passten nicht wörtlich; Loop-Schluss mit Eröffnungsbild verschenkte den Teaser auf die neue Serie (Kristallhöhle).
 - Datenbasis noch klein – Tendenzen, keine festen Regeln.
 
 ## Verlauf (Stand-Abrufe)
@@ -86,3 +87,4 @@ Quelle: eigene Abrufe + YouTube-Retention-Report 29.10. (erste 16 h: T5 411 Aufr
 | 2026-12-10 | Blitzglas 2 | 63 s | 254 | 6 | 1 |
 | 2026-12-10 | Blitzglas 3 | 62 s | 753 | 9 | 1 |
 | 2026-12-10 | Blitzglas 4 | – | (noch nicht ≥ 2 Tage öffentlich/gelistet) | – | – |
+| 2026-12-12 | Blitzglas 5 | 61 s | 144 (38 h) | 1 | – |
