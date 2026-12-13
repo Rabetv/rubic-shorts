@@ -1,0 +1,210 @@
+{
+ "series": "naica",
+ "title": "Naica – die Höhle der Riesenkristalle",
+ "music": "02-harp-mystery.mp3",
+ "sources": [
+  "https://www.livescience.com/planet-earth/geology/cave-of-crystals-the-deadly-cavern-in-mexico-dubbed-the-sistine-chapel-of-crystals",
+  "https://www.nationalgeographic.com/science/article/giant-crystal-cave-mexico-mystery-solved",
+  "https://en.wikipedia.org/wiki/Cave_of_the_Crystals"
+ ],
+ "plan": [
+  "Teil 1: Entdeckung 2000 beim Lüftungstunnel, ~300 m tief, Selenit/Gips, größter Kristall ~11 m. Cliffhanger: 58 °C, 10 Minuten.",
+  "Teil 2: Warum die Höhle tötet – 58 °C, >90 % Luftfeuchte, Schweiß kühlt nicht; Forscher mit Kühlanzügen/Eiswesten. Fakten prüfen.",
+  "Teil 3: Wie wuchsen sie? Magma, Wasser knapp unter ~58 °C, Anhydrit → Gips, langsamstes gemessenes Kristallwachstum (García-Ruiz/Van Driessche). Fakten prüfen.",
+  "Teil 4: Leben im Kristall – Mikroben in Flüssigkeitseinschlüssen (Penelope Boston, 2017), wiederbelebt. Fakten prüfen.",
+  "Teil 5: Pumpen aus, Höhle geflutet – wachsen die Kristalle weiter? Fakten prüfen."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "yt_title": "Wer versteckte 11-Meter-Kristalle unter Mexiko? 💎 Naica Teil 1",
+   "description": "Naica, Chihuahua (Mexiko): Im Jahr 2000 stoßen Bergleute beim Bohren eines Lüftungstunnels rund 300 Meter unter der Erde auf eine Höhle voller Riesenkristalle aus Selenit (Gips) – der größte rund 11 Meter lang. Gewachsen sind sie extrem langsam in warmem, mineralreichem Wasser. Teil 1 der Serie Naica.\n\nWas schätzt du: hundert Jahre – oder Hunderttausende? Schreib es in die Kommentare.\n\n#naica #kristalle #selenit #höhle #mexiko #steine #shorts",
+   "tags": [
+    "Naica",
+    "Kristallhöhle",
+    "Cueva de los Cristales",
+    "Selenit",
+    "Gips",
+    "Riesenkristalle",
+    "Mexiko",
+    "Steine"
+   ],
+   "voice": "NBqeXKdZHweef6y0B67V",
+   "voice_model": "eleven_v4",
+   "shots": [
+    {
+     "img": {
+      "unsplash": "giant selenite crystals cave"
+     },
+     "text": "11-Meter-Kristalle",
+     "key": "Kristalle",
+     "say": "Kristalle, elf Meter lang, dreihundert Meter unter der Wüste Mexikos. Wer hat sie dort versteckt?",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "diagram": "depth",
+      "depth": 300,
+      "label": "300 m",
+      "refs": [
+       {
+        "h": 157,
+        "label": "Kölner Dom"
+       }
+      ],
+      "bg": {
+       "unsplash": "chihuahua desert mexico"
+      }
+     },
+     "text": "Naica, Mexiko",
+     "key": "Naica",
+     "say": "Naica, ein Bergwerk in Chihuahua. Silber, Blei, Zink – sonst nichts Besonderes.",
+     "motion": "pan_d",
+     "amount": 0.05,
+     "tag": "[serious]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "underground mine tunnel"
+     },
+     "text": "Jahr 2000",
+     "key": "Lüftungstunnel",
+     "say": "Im Jahr zweitausend treiben Bergleute einen Lüftungstunnel durch den Fels.",
+     "motion": "pan_r",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "rock drilling tunnel"
+     },
+     "text": "Durchbruch",
+     "key": "Leere",
+     "say": "Dann bricht der Bohrer plötzlich ins Leere.",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true
+    },
+    {
+     "img": {
+      "unsplash": "crystal cave"
+     },
+     "text": "Eine Höhle",
+     "key": "Höhle",
+     "say": "Dahinter: eine Höhle. Voller riesiger weißer Balken, kreuz und quer.",
+     "motion": "pan_l",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "unsplash": "ice cave"
+     },
+     "text": "Eis?",
+     "key": "Eis",
+     "say": "Eis? Nein. Da unten ist es brütend heiß.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "quartz crystal cluster"
+     },
+     "text": "Quarz?",
+     "key": "Quarz",
+     "say": "Glas? Quarz? Auch falsch.",
+     "motion": "pan_u",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "selenite crystal"
+     },
+     "text": "Selenit",
+     "key": "Selenit",
+     "say": "Es ist Gips. Selenit – so weich, dass ein Fingernagel ihn ritzt.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "diagram": "depth",
+      "depth": 11,
+      "label": "11 m",
+      "refs": [
+       {
+        "h": 1.8,
+        "label": "Mensch"
+       }
+      ],
+      "bg": {
+       "unsplash": "white crystal"
+      }
+     },
+     "text": "So lang wie ein Bus",
+     "key": "elf",
+     "say": "Der größte Kristall: elf Meter lang, einen Meter dick.",
+     "motion": "pan_u",
+     "amount": 0.05,
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "giant crystal beam"
+     },
+     "text": "Wie lange?",
+     "key": "schätzt",
+     "say": "Was schätzt du: hundert Jahre Wachstum – oder Hunderttausende?",
+     "motion": "push",
+     "amount": 0.05,
+     "pause": 0.3,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "crystal macro white"
+     },
+     "text": "Hunderttausende",
+     "key": "Hunderttausende",
+     "say": "Eher Hunderttausende. In warmem Wasser, unvorstellbar langsam.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "steam hot cave"
+     },
+     "text": "Folgen für Teil 2",
+     "key": "Problem",
+     "say": "Doch wer heute hineingeht, hat ein Problem.",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[whispers]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "thermometer heat"
+     },
+     "text": "58 Grad",
+     "key": "Grad",
+     "say": "Achtundfünfzig Grad, feuchte Luft. Nach zehn Minuten wird es gefährlich.",
+     "motion": "pull",
+     "amount": 0.05,
+     "text_out": 0.5
+    }
+   ]
+  }
+ ],
+ "next_series_idea": "Vulkan-/Wasser-Thema (z. B. Giant's Causeway Basaltsäulen oder Glas aus Vulkanen: Obsidian) – Fakten vor dem Schreiben prüfen"
+}
