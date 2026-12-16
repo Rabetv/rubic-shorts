@@ -5,7 +5,9 @@
  "sources": [
   "https://www.livescience.com/planet-earth/geology/cave-of-crystals-the-deadly-cavern-in-mexico-dubbed-the-sistine-chapel-of-crystals",
   "https://www.nationalgeographic.com/science/article/giant-crystal-cave-mexico-mystery-solved",
-  "https://en.wikipedia.org/wiki/Cave_of_the_Crystals"
+  "https://en.wikipedia.org/wiki/Cave_of_the_Crystals",
+  "https://science.howstuffworks.com/environmental/earth/geology/mexico-giant-crystal-cave.htm",
+  "https://www.nationalgeographic.com/adventure/article/101007-lost-crystal-caves-mexico-science-mine-superman-ice-palace"
  ],
  "plan": [
   "Teil 1: Entdeckung 2000 beim Lüftungstunnel, ~300 m tief, Selenit/Gips, größter Kristall ~11 m. Cliffhanger: 58 °C, 10 Minuten.",
@@ -202,6 +204,198 @@
      "motion": "pull",
      "amount": 0.05,
      "text_out": 0.5
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "yt_title": "Warum ertrinkt man in dieser Kristallhöhle – ohne Wasser? 💎 Naica Teil 2",
+   "description": "Naica, Chihuahua (Mexiko): In der Kristallhöhle herrschen bis zu 58 °C bei fast 100 % Luftfeuchte. Schweiß verdunstet nicht mehr und kühlt nicht, in der kühleren Lunge kondensiert Wasserdampf. Ohne Schutz wird es nach etwa zehn Minuten lebensgefährlich – Forscher stiegen nur mit eisgekühlten Anzügen und gekühlter Atemluft hinab. Teil 2 der Serie Naica.\n\nTeil 1 verpasst? https://youtube.com/shorts/4tubSgdYOEQ\n\nWürdest du da hinuntersteigen – ja oder nein? Schreib es in die Kommentare.\n\n#naica #kristalle #höhle #mexiko #selenit #steine #shorts",
+   "tags": [
+    "Naica",
+    "Kristallhöhle",
+    "Cueva de los Cristales",
+    "Hitze",
+    "Luftfeuchtigkeit",
+    "Selenit",
+    "Mexiko",
+    "Steine"
+   ],
+   "voice": "NBqeXKdZHweef6y0B67V",
+   "voice_model": "eleven_v4",
+   "shots": [
+    {
+     "img": {
+      "unsplash": "giant selenite crystals cave"
+     },
+     "text": "Ertrinken ohne Wasser?",
+     "key": "ertrinken",
+     "say": "Eine Höhle in Mexiko, in der man ertrinken kann – ohne einen Tropfen Wasser. Wie geht das?",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "steam rising dark"
+     },
+     "text": "58 Grad",
+     "key": "Grad",
+     "say": "Achtundfünfzig Grad – und fast hundert Prozent Luftfeuchte.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "diagram": "depth",
+      "depth": 300,
+      "label": "300 m",
+      "refs": [
+       {
+        "h": 157,
+        "label": "Kölner Dom"
+       }
+      ],
+      "bg": {
+       "unsplash": "crystal cave"
+      }
+     },
+     "text": "Naica",
+     "key": "Naica",
+     "say": "Das ist Naica, die Kristallhöhle, dreihundert Meter unter der Wüste.",
+     "motion": "pan_d",
+     "amount": 0.05,
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "water droplets macro"
+     },
+     "text": "Schweiß kühlt",
+     "key": "Schweiß",
+     "say": "Normalerweise rettet uns der Schweiß. Er verdunstet und kühlt die Haut.",
+     "motion": "pan_r",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "condensation drops glass"
+     },
+     "text": "Keine Kühlung",
+     "key": "verdunstet",
+     "say": "Hier unten verdunstet nichts mehr. Der Schweiß läuft nur noch herunter.",
+     "motion": "pan_u",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "lungs anatomy illustration"
+     },
+     "text": "Die Lunge",
+     "key": "Lunge",
+     "say": "Und dann die Lunge.",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[nervous]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "cold glass condensation"
+     },
+     "text": "Wasser in der Lunge",
+     "key": "kühler",
+     "say": "Sie ist kühler als die Luft. Der Dampf schlägt sich darin nieder, wie an einem kalten Glas.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "unsplash": "red thermometer high temperature"
+     },
+     "text": "10 Minuten",
+     "key": "zehn",
+     "say": "Der Körper heizt sich auf. Nach etwa zehn Minuten wird es lebensgefährlich.",
+     "motion": "pan_l",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "ice blocks"
+     },
+     "text": "Rüstung aus Eis",
+     "key": "Eis",
+     "say": "Also bauten sich die Forscher eine Rüstung aus Eis.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "ice pack cooling"
+     },
+     "text": "Kühlanzug",
+     "key": "Atemmaske",
+     "say": "Anzüge voller Eispacks, dazu eine Atemmaske mit gekühlter Luft.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "dark crystal cave entrance"
+     },
+     "text": "Würdest du?",
+     "key": "hinuntersteigen",
+     "say": "Würdest du da hinuntersteigen? Ja oder nein?",
+     "motion": "push",
+     "amount": 0.05,
+     "pause": 0.3,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "mine tunnel lights"
+     },
+     "text": "Sofort raus",
+     "key": "raus",
+     "say": "Selbst mit Eis-Anzug: nur kurze Einsätze. Dann sofort raus zum Abkühlen.",
+     "motion": "pan_l",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "hot spring mineral water"
+     },
+     "text": "Die Hitze",
+     "key": "erschaffen",
+     "say": "Doch genau diese Hitze hat die Riesen erst erschaffen.",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[whispers]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "magma lava glowing"
+     },
+     "text": "Folgen für Teil 3",
+     "key": "Rubic",
+     "say": "Folge Rubic für Teil drei.",
+     "motion": "pull",
+     "amount": 0.05,
+     "text_out": 0.5,
+     "no_split": true
     }
    ]
   }
