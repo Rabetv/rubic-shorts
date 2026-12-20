@@ -1,6 +1,6 @@
 # Rubic Shorts – Routine ca. alle 3 Tage (sparsam!)
 
-Kanal: **Rubic (@rubic.shorts)**, Thema **Steine und die vier Elemente** (Feuer, Wasser, Erde, Wind).
+Kanal: **Rubic (`@rubic.shorts`)**, Thema **Steine und die vier Elemente** (Feuer, Wasser, Erde, Wind).
 Etwa alle 3 Tage (am 1., 4., 7., … 28. jedes Monats, 10× pro Monat) ein deutscher Short (Teil einer Serie), eingeplant über Metricool für 18:00 deutsche Zeit.
 Keine Werbung im Video (kein Shop, kein Logo, kein Produkt). Der Shop-Link steht nur in der Kanal-Bio.
 
