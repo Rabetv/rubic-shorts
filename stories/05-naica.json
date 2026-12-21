@@ -7,7 +7,9 @@
   "https://www.nationalgeographic.com/science/article/giant-crystal-cave-mexico-mystery-solved",
   "https://en.wikipedia.org/wiki/Cave_of_the_Crystals",
   "https://science.howstuffworks.com/environmental/earth/geology/mexico-giant-crystal-cave.htm",
-  "https://www.nationalgeographic.com/adventure/article/101007-lost-crystal-caves-mexico-science-mine-superman-ice-palace"
+  "https://www.nationalgeographic.com/adventure/article/101007-lost-crystal-caves-mexico-science-mine-superman-ice-palace",
+  "https://phys.org/news/2011-09-slowest-crystal-growth.html",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3179101"
  ],
  "plan": [
   "Teil 1: Entdeckung 2000 beim Lüftungstunnel, ~300 m tief, Selenit/Gips, größter Kristall ~11 m. Cliffhanger: 58 °C, 10 Minuten.",
@@ -392,6 +394,188 @@
      "text": "Folgen für Teil 3",
      "key": "Rubic",
      "say": "Folge Rubic für Teil drei.",
+     "motion": "pull",
+     "amount": 0.05,
+     "text_out": 0.5,
+     "no_split": true
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "yt_title": "Warum brauchen diese Kristalle eine Million Jahre? 💎 Naica Teil 3",
+   "description": "Naica, Chihuahua (Mexiko): Die Gipskristalle der Kristallhöhle wachsen extrem langsam. Im Labor maßen Forscher mit Naica-Wasser bei 55 °C das langsamste je direkt gemessene Kristallwachstum – rund ein Milliardstel Meter pro Tag; für einen Meter Dicke wären fast eine Million Jahre nötig (Van Driessche u. a., PNAS 2011). Entstanden sind sie, weil Magma das Gestein aufheizte: Anhydrit ist nur über ca. 58 °C stabil, darunter löste er sich und lieferte den Stoff für Gips. Die Temperatur blieb viele hunderttausend Jahre knapp darunter. Teil 3 der Serie Naica.\n\nTeil 1 verpasst? https://youtube.com/shorts/4tubSgdYOEQ\n\nWas schätzt du: tausend Jahre – oder hunderttausende? Schreib es in die Kommentare.\n\n#naica #kristalle #höhle #mexiko #gips #steine #shorts",
+   "tags": [
+    "Naica",
+    "Kristallhöhle",
+    "Cueva de los Cristales",
+    "Kristallwachstum",
+    "Gips",
+    "Anhydrit",
+    "Selenit",
+    "Mexiko",
+    "Steine"
+   ],
+   "voice": "NBqeXKdZHweef6y0B67V",
+   "voice_model": "eleven_v4",
+   "shots": [
+    {
+     "img": {
+      "unsplash": "giant selenite crystals cave"
+     },
+     "text": "Langsamster Kristall",
+     "key": "Kristalle",
+     "say": "Elf Meter lange Kristalle – und sie wuchsen langsamer als alles, was je gemessen wurde. Wie geht das?",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[mysterious]",
+     "img2": {
+      "diagram": "depth",
+      "depth": 11,
+      "label": "11 m",
+      "refs": [
+       {
+        "h": 1.8,
+        "label": "Mensch"
+       }
+      ]
+     }
+    },
+    {
+     "img": {
+      "unsplash": "magnifying glass crystal macro"
+     },
+     "text": "1 Milliardstel Meter",
+     "key": "Milliardstel",
+     "say": "Ein Milliardstel Meter pro Tag. Mit bloßem Auge: nichts.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "laboratory glassware water"
+     },
+     "text": "Naica im Labor",
+     "key": "Labor",
+     "say": "Forscher holten Wasser aus Naica ins Labor und maßen nach.",
+     "motion": "pan_r",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "hourglass sand time"
+     },
+     "text": "1 Meter = 1 Mio. Jahre",
+     "key": "Million",
+     "say": "Bei fünfundfünfzig Grad braucht ein Meter Dicke fast eine Million Jahre.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true
+    },
+    {
+     "img": {
+      "unsplash": "dark mountain desert night"
+     },
+     "text": "Woher?",
+     "key": "Stoff",
+     "say": "Doch woher kam der Stoff für diese Riesen?",
+     "motion": "pan_u",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[curious]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "magma lava glowing"
+     },
+     "text": "Magma",
+     "key": "Magma",
+     "say": "Unter dem Berg lag Magma. Es heizte das Wasser im Gestein auf.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "white mineral rock specimen"
+     },
+     "text": "Anhydrit",
+     "key": "Anhydrit",
+     "say": "Im Gestein steckte Anhydrit – ein Mineral, das nur über achtundfünfzig Grad stabil bleibt.",
+     "motion": "pan_l",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "hot spring steam"
+     },
+     "text": "Unter 58 Grad",
+     "key": "löste",
+     "say": "Dann kühlte das Magma ab. Knapp unter achtundfünfzig Grad löste sich der Anhydrit auf.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "unsplash": "gypsum selenite crystal macro"
+     },
+     "text": "Gips",
+     "key": "Gips",
+     "say": "Das Wasser wurde reich an Gips – und gab ihn Schicht für Schicht an die Kristalle ab.",
+     "motion": "pan_d",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "crystal cave dark"
+     },
+     "text": "Wie alt?",
+     "key": "alt",
+     "say": "Was schätzt du: tausend Jahre alt – oder hunderttausende?",
+     "motion": "push",
+     "amount": 0.05,
+     "pause": 0.3,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "selenite crystal beams cave"
+     },
+     "text": "Hunderttausende Jahre",
+     "key": "hunderttausend",
+     "say": "Die Hitze blieb viele hunderttausend Jahre fast gleich. So lange wuchsen sie.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "fluid inclusion crystal bubble macro"
+     },
+     "text": "Etwas lebt",
+     "key": "lebt",
+     "say": "Und tief in ihnen eingeschlossen: etwas, das noch lebt.",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[whispers]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "bacteria microscope"
+     },
+     "text": "Folgen für Teil 4",
+     "key": "Rubic",
+     "say": "Folge Rubic für Teil vier.",
      "motion": "pull",
      "amount": 0.05,
      "text_out": 0.5,

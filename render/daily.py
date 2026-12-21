@@ -65,8 +65,13 @@ def cmd_build(voice):
     # Zustand fortschreiben
     st["used_photos"] = sorted(set(st.get("used_photos", [])) | set(info["used"]))
     last = max([h.get("publish", h["date"]) for h in st["history"]] or [today])
-    publish = max(datetime.date.fromisoformat(today),
-                  datetime.date.fromisoformat(last) + datetime.timedelta(days=2)).isoformat()
+    # Fester Rhythmus: 1., 4., 7., … 28. des Monats; nächster freier Termin nach dem letzten geplanten,
+    # frühestens morgen (Puffer: jeder Lauf plant ein Video im Voraus ein).
+    d = max(datetime.date.fromisoformat(today) + datetime.timedelta(days=1),
+            datetime.date.fromisoformat(last) + datetime.timedelta(days=1))
+    while not (d.day <= 28 and d.day % 3 == 1):
+        d += datetime.timedelta(days=1)
+    publish = d.isoformat()
     st["history"].append({"date": today, "publish": publish, "story": st["story"], "part": part["part"], "file": out})
     st["next_part"] = part["part"] + 1
     json.dump(st, open("state.json", "w"), indent=1, ensure_ascii=False)
