@@ -501,7 +501,7 @@
     },
     {
      "img": {
-      "unsplash": "hot spring steam"
+      "unsplash": "steaming fumarole volcanic"
      },
      "text": "Unter 58 Grad",
      "key": "löste",
@@ -532,7 +532,10 @@
      "motion": "push",
      "amount": 0.05,
      "pause": 0.3,
-     "tag": "[curious]"
+     "tag": "[curious]",
+     "img2": {
+      "unsplash": "selenite crystal"
+     }
     },
     {
      "img": {
