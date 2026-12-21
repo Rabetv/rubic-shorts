@@ -262,7 +262,8 @@
       ],
       "bg": {
        "unsplash": "crystal cave"
-      }
+      },
+      "bolt": false
      },
      "text": "Naica",
      "key": "Naica",
@@ -376,7 +377,7 @@
     },
     {
      "img": {
-      "unsplash": "hot spring mineral water"
+      "unsplash": "geothermal steam vent rocks"
      },
      "text": "Die Hitze",
      "key": "erschaffen",
@@ -429,18 +430,7 @@
      "motion": "push",
      "amount": 0.05,
      "hit": true,
-     "tag": "[mysterious]",
-     "img2": {
-      "diagram": "depth",
-      "depth": 11,
-      "label": "11 m",
-      "refs": [
-       {
-        "h": 1.8,
-        "label": "Mensch"
-       }
-      ]
-     }
+     "tag": "[mysterious]"
     },
     {
      "img": {
