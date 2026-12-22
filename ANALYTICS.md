@@ -100,3 +100,5 @@ Quelle: eigene Abrufe + YouTube-Retention-Report 29.10. (erste 16 h: T5 411 Aufr
 | 2026-12-16 | Naica 1 | 61 s | 249 (3 Tage) | 5 | 1 |
 | 2026-12-19 | Blitzglas 5 | 61 s | 167 | 2 | 1 |
 | 2026-12-19 | Naica 1 | 61 s | 249 (6 Tage) | 5 | 1 |
+| 2026-12-22 | Blitzglas 5 | 61 s | 167 | 2 | 1 |
+| 2026-12-22 | Naica 1 | 61 s | 252 (9 Tage) | 5 | 1 |
