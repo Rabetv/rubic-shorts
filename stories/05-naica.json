@@ -806,15 +806,7 @@
      "motion": "pan_d",
      "amount": 0.05,
      "img2": {
-      "diagram": "depth",
-      "depth": 300,
-      "label": "300 m",
-      "refs": [
-       {
-        "h": 157,
-        "label": "Kölner Dom"
-       }
-      ]
+      "unsplash": "cologne cathedral"
      }
     },
     {
