@@ -833,7 +833,7 @@
      },
      "text": "2015: Schluss",
      "key": "zweitausendfünfzehn",
-     "say": "Dann, zweitausendfünfzehn: Das Bergwerk läuft voll. Der Betrieb wird eingestellt.",
+     "say": "Dann, zweitausendfünfzehn: Das Bergwerk läuft voll.",
      "motion": "push",
      "amount": 0.05,
      "hit": true,
@@ -869,7 +869,7 @@
      },
      "text": "Trüb und löchrig",
      "key": "trüb",
-     "say": "Über viele Jahre würden sie trüb, bekämen Löcher und blätterten ab.",
+     "say": "Über viele Jahre könnten sie trüb werden und Löcher bekommen.",
      "motion": "pan_l",
      "amount": 0.05
     },
@@ -906,7 +906,7 @@
      },
      "text": "Noch mehr Höhlen",
      "key": "tiefer",
-     "say": "Ein Forscher vermutet: Noch tiefer im Berg liegen weitere solche Höhlen. Unentdeckt.",
+     "say": "Ein Forscher vermutet: Noch tiefer im Berg liegen weitere solche Höhlen.",
      "motion": "push",
      "amount": 0.05,
      "tag": "[mysterious]"
