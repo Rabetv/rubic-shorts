@@ -11,7 +11,9 @@
   "https://phys.org/news/2011-09-slowest-crystal-growth.html",
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3179101",
   "https://www.nationalgeographic.com/science/article/crystal-caves-mine-microbes-mexico-boston-aaas-aliens-science",
-  "https://www.sciencenews.org/article/microbes-survived-inside-giant-cave-crystals-50000-years"
+  "https://www.sciencenews.org/article/microbes-survived-inside-giant-cave-crystals-50000-years",
+  "https://en.wikipedia.org/wiki/Naica_Mine",
+  "https://axial.acs.org/materials-science/giant-crystals-in-mexican-cave-face-dehydration"
  ],
  "plan": [
   "Teil 1: Entdeckung 2000 beim Lüftungstunnel, ~300 m tief, Selenit/Gips, größter Kristall ~11 m. Cliffhanger: 58 °C, 10 Minuten.",
@@ -748,7 +750,193 @@
      "no_split": true
     }
    ]
+  },
+  {
+   "part": 5,
+   "yt_title": "Warum kommt niemand mehr zu Mexikos Riesenkristallen? 💎 Naica Teil 5",
+   "description": "Naica, Chihuahua (Mexiko): Die Kristallhöhle in rund 300 m Tiefe war nur zugänglich, weil das Bergwerk Grundwasser abpumpte. 2015 stellte der Betreiber den Betrieb wegen nicht beherrschbarer Überflutung ein, die Höhle wurde geschlossen. Laborversuche zeigen, dass Gips an der Luft Wasser verlieren und seine Oberfläche mit der Zeit trüb und löchrig werden kann. Unter Wasser können die Kristalle laut dem Forscher Juan Manuel García-Ruiz weiterwachsen; er vermutet weitere Höhlen in der Tiefe. Teil 5 der Serie Naica.\n\nTeil 2 verpasst? https://youtube.com/shorts/yny57y8FTI4\n\nWürdest du die Höhle wieder leerpumpen? Ja oder nein? Schreib es in die Kommentare.\n\n#naica #kristalle #höhle #mexiko #gips #steine #shorts",
+   "tags": [
+    "Naica",
+    "Kristallhöhle",
+    "Cueva de los Cristales",
+    "Riesenkristalle",
+    "Selenit",
+    "Gips",
+    "Bergwerk",
+    "Mexiko",
+    "Steine"
+   ],
+   "voice": "NBqeXKdZHweef6y0B67V",
+   "voice_model": "eleven_v4",
+   "shots": [
+    {
+     "img": {
+      "unsplash": "giant selenite crystals cave"
+     },
+     "text": "Für immer zu?",
+     "key": "Kristalle",
+     "say": "Elf Meter lange Kristalle unter Mexiko – und kein Mensch kommt mehr zu ihnen. Warum?",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "flooded mine tunnel"
+     },
+     "text": "Das Wasser kam",
+     "key": "Wasser",
+     "say": "Weil das Wasser zurückkam. Und niemand konnte es aufhalten.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[serious]",
+     "img2": {
+      "unsplash": "dark water cave"
+     }
+    },
+    {
+     "img": {
+      "unsplash": "dark mine shaft"
+     },
+     "text": "Naica: 300 m tief",
+     "key": "Naica",
+     "say": "Die Höhle von Naica liegt dreihundert Meter tief. Fast zwei Kölner Dome.",
+     "motion": "pan_d",
+     "amount": 0.05,
+     "img2": {
+      "diagram": "depth",
+      "depth": 300,
+      "label": "300 m",
+      "refs": [
+       {
+        "h": 157,
+        "label": "Kölner Dom"
+       }
+      ]
+     }
+    },
+    {
+     "img": {
+      "unsplash": "industrial water pump pipes"
+     },
+     "text": "Nur dank Pumpen",
+     "key": "Pumpen",
+     "say": "Von Natur aus steht sie unter Wasser. Nur die Pumpen eines Bergwerks hielten sie trocken.",
+     "motion": "pan_r",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "water flooding underground tunnel"
+     },
+     "text": "2015: Schluss",
+     "key": "zweitausendfünfzehn",
+     "say": "Dann, zweitausendfünfzehn: Das Bergwerk läuft voll. Der Betrieb wird eingestellt.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "unsplash": "underwater cave light"
+     },
+     "text": "Katastrophe?",
+     "key": "Katastrophe",
+     "say": "Eine Katastrophe? Vielleicht sogar die Rettung.",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true,
+     "no_split": true,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "gypsum crystal selenite"
+     },
+     "text": "Gefahr: Luft",
+     "key": "Luft",
+     "say": "Denn an der Luft sind die Riesen in Gefahr. Der Gips kann dort sein Wasser verlieren.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "cracked white mineral surface"
+     },
+     "text": "Trüb und löchrig",
+     "key": "trüb",
+     "say": "Über viele Jahre würden sie trüb, bekämen Löcher und blätterten ab.",
+     "motion": "pan_l",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "cave lake crystal clear water"
+     },
+     "text": "Leerpumpen?",
+     "key": "leerpumpen",
+     "say": "Würdest du die Höhle wieder leerpumpen?",
+     "motion": "push",
+     "amount": 0.05,
+     "pause": 0.3,
+     "tag": "[curious]",
+     "img2": {
+      "unsplash": "water pouring from pipe"
+     }
+    },
+    {
+     "img": {
+      "unsplash": "underwater crystals"
+     },
+     "text": "Sie wachsen weiter",
+     "key": "wachsen",
+     "say": "Im Wasser sind sie geschützt. Und dort können sie sogar weiter wachsen.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[warmly]"
+    },
+    {
+     "img": {
+      "unsplash": "dark cave entrance"
+     },
+     "text": "Noch mehr Höhlen",
+     "key": "tiefer",
+     "say": "Ein Forscher vermutet: Noch tiefer im Berg liegen weitere solche Höhlen. Unentdeckt.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "racetrack playa death valley"
+     },
+     "text": "Folgen für die neue Serie",
+     "key": "Kalifornien",
+     "say": "Noch rätselhafter ist ein ausgetrockneter See in Kalifornien.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "riser": true
+    },
+    {
+     "img": {
+      "unsplash": "sailing stone racetrack playa"
+     },
+     "text": "Wer schiebt sie?",
+     "key": "Felsen",
+     "say": "Dort wandern schwere Felsen. Ganz allein.",
+     "motion": "pull",
+     "amount": 0.05,
+     "text_out": 0.5,
+     "no_split": true,
+     "tag": "[whispers]"
+    }
+   ]
   }
  ],
- "next_series_idea": "Ideen (YouTube-KI 13.12.): Brennender Krater von Darvaza (Feuer, seit 1971), Wandernde Steine im Death Valley (Eis schiebt Felsen), Blood Falls Antarktis (rotes Eisen-Salzwasser, Mikroben). Bevorzugt mit Bezug zum deutschsprachigen Raum oder vertrautem Vergleich – Fakten vor dem Schreiben prüfen."
+ "next_series_idea": "NÄCHSTE SERIE (in Naica 5 angeteasert): Wandernde Steine, Racetrack Playa, Death Valley (Kalifornien) – Quellen: https://pmc.ncbi.nlm.nih.gov/articles/PMC4146553 , https://www.nps.gov/deva/learn/news/racetrack.htm . Danach: Ideen (YouTube-KI 13.12.): Brennender Krater von Darvaza (Feuer, seit 1971), Wandernde Steine im Death Valley (Eis schiebt Felsen), Blood Falls Antarktis (rotes Eisen-Salzwasser, Mikroben). Bevorzugt mit Bezug zum deutschsprachigen Raum oder vertrautem Vergleich – Fakten vor dem Schreiben prüfen."
 }
