@@ -771,7 +771,7 @@
    "shots": [
     {
      "img": {
-      "unsplash": "giant selenite crystals cave"
+      "unsplash": "white crystal cluster"
      },
      "text": "Für immer zu?",
      "key": "Kristalle",
@@ -783,7 +783,7 @@
     },
     {
      "img": {
-      "unsplash": "flooded mine tunnel"
+      "unsplash": "dark flooding water splash"
      },
      "text": "Das Wasser kam",
      "key": "Wasser",
@@ -793,7 +793,7 @@
      "hit": true,
      "tag": "[serious]",
      "img2": {
-      "unsplash": "dark water cave"
+      "unsplash": "flooded mine tunnel"
      }
     },
     {
@@ -898,7 +898,10 @@
      "motion": "push",
      "amount": 0.05,
      "hit": true,
-     "tag": "[warmly]"
+     "tag": "[warmly]",
+     "img2": {
+      "unsplash": "crystal macro white"
+     }
     },
     {
      "img": {
@@ -913,7 +916,7 @@
     },
     {
      "img": {
-      "unsplash": "racetrack playa death valley"
+      "unsplash": "salt flat cracked ground mountains"
      },
      "text": "Folgen für die neue Serie",
      "key": "Kalifornien",
@@ -924,7 +927,7 @@
     },
     {
      "img": {
-      "unsplash": "sailing stone racetrack playa"
+      "unsplash": "racetrack playa death valley"
      },
      "text": "Wer schiebt sie?",
      "key": "Felsen",
