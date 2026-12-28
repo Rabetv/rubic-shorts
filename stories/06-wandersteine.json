@@ -63,7 +63,7 @@
      "hit": true,
      "tag": "[serious]",
      "img2": {
-      "unsplash": "cracked dry lake bed"
+      "unsplash": "dried mud cracks texture"
      }
     },
     {
@@ -89,7 +89,7 @@
     },
     {
      "img": {
-      "unsplash": "dust devil desert"
+      "unsplash": "sandstorm dust cloud desert"
      },
      "text": "Wirbelwinde?",
      "key": "Wirbelwinde",
@@ -100,7 +100,7 @@
     },
     {
      "img": {
-      "unsplash": "airplane propeller close up"
+      "unsplash": "airplane propeller engine"
      },
      "text": "Test mit Propeller",
      "key": "Propeller",
@@ -111,7 +111,7 @@
     },
     {
      "img": {
-      "unsplash": "storm bent palm trees wind"
+      "unsplash": "hurricane storm clouds"
      },
      "text": "Ein Orkan?",
      "key": "Orkan",
@@ -132,7 +132,7 @@
      "riser": true,
      "tag": "[mysterious]",
      "img2": {
-      "nasa_id": "GSFC_20171208_Archive_e002023"
+      "nasa_id": "GSFC_20171208_Archive_e002043"
      }
     },
     {
@@ -146,9 +146,7 @@
      "amount": 0.05,
      "pause": 0.3,
      "tag": "[curious]",
-     "img2": {
-      "nasa_id": "GSFC_20171208_Archive_e002043"
-     }
+     "no_split": true
     },
     {
      "img": {
@@ -164,13 +162,17 @@
     },
     {
      "img": {
-      "unsplash": "two rocks desert"
+      "nasa_id": "GSFC_20171208_Archive_e002005",
+      "fx": 0.8
      },
      "text": "Gleicher Wind",
      "key": "Wind",
      "say": "Derselbe Kreis. Derselbe Wind. Und doch wandert nur einer.",
      "motion": "pan_r",
-     "amount": 0.05
+     "amount": 0.05,
+     "img2": {
+      "nasa_id": "GSFC_20171208_Archive_e002004"
+     }
     },
     {
      "img": {
