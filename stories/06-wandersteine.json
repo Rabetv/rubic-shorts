@@ -100,14 +100,17 @@
     },
     {
      "img": {
-      "unsplash": "airplane propeller engine"
+      "unsplash": "cessna propeller"
      },
      "text": "Test mit Propeller",
      "key": "Propeller",
      "say": "Forscher testen sogar einen Flugzeug-Propeller. Und auf nassem Boden rutschen die Steine wirklich.",
      "motion": "push",
      "amount": 0.05,
-     "hit": true
+     "hit": true,
+     "img2": {
+      "unsplash": "vintage propeller plane"
+     }
     },
     {
      "img": {
