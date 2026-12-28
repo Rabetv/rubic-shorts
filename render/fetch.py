@@ -82,8 +82,22 @@ def nasa(query, used):
     raise RuntimeError(f"Kein NASA-Bild für '{query}'")
 
 
+def nasa_id(nid):
+    """Genau dieses NASA-Bild (Wiederverwendung in späteren Teilen erlaubt)."""
+    os.makedirs(CACHE, exist_ok=True)
+    path = os.path.join(CACHE, "n_" + hashlib.md5(nid.encode()).hexdigest() + ".jpg")
+    if not os.path.exists(path):
+        assets = json.loads(_get(f"https://images-api.nasa.gov/asset/{nid}"))["collection"]["items"]
+        hrefs = [a["href"] for a in assets]
+        url = ([h for h in hrefs if "~orig" in h] or [h for h in hrefs if "~large" in h])[0]
+        open(path, "wb").write(_get(url.replace("http://", "https://").replace(" ", "%20"), timeout=180))
+    return path, {"source": "nasa", "id": nid, "title": "NASA Goddard"}
+
+
 def fetch(spec, used):
-    """spec: {"unsplash": "query"} | {"nasa": "query"} | {"id": "u_xxx"}"""
+    """spec: {"unsplash": "query"} | {"nasa": "query"} | {"nasa_id": "GSFC_..."}"""
+    if "nasa_id" in spec:
+        return nasa_id(spec["nasa_id"])
     if "nasa" in spec:
         return nasa(spec["nasa"], used)
     return unsplash(spec["unsplash"], used)

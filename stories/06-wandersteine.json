@@ -1,0 +1,203 @@
+{
+ "series": "wandersteine",
+ "title": "Wandernde Steine im Death Valley",
+ "music": "03-strings-tension.mp3",
+ "sources": [
+  "https://doi.org/10.1371/journal.pone.0105948",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4146553",
+  "https://home.nps.gov/deva/planyourvisit/the-racetrack.htm",
+  "https://en.wikipedia.org/wiki/Racetrack_Playa",
+  "https://www.livescience.com/planet-earth/geology/racetrack-playa-the-home-of-death-valley-s-mysterious-sailing-stones"
+ ],
+ "images_note": "Echte Racetrack-Fotos (NASA Goddard, gemeinfrei) per {\"nasa_id\": \"GSFC_20171208_Archive_e00NNNN\"}: 2004 Stein+Spur hochkant, 2043 Stein+Spur, 2005 viele Spuren, 2023 großer Stein nah, 2056 Stein mit Hut/Brille, 2022 Stein mit Stecknadeln (Personen am Rand). Unsplash hat keine Racetrack-Fotos.",
+ "plan": [
+  "Teil 1: Rätsel, 320 kg, 460 m, Propeller-Test, Pfahl-Falle (ein Stein entkommt). Cliffhanger: Sender, zwei Augenzeugen.",
+  "Teil 2: Dezember 2013 – 15 Steine mit GPS, Teich höchstens 7 cm tief, Eis 3–6 mm, Wind nur 3–5 m/s, Steine 2–6 m/min, knackendes Eis; Vettern Norris sehen es zufällig. Auflösung: dünnes Eis schiebt.",
+  "Teil 3: Spuren ohne Stein – wurden Steine gestohlen? Verdacht auf Touristen, Lösung: Eisschollen hinterlassen Spuren (NPS). Fakten prüfen.",
+  "Teil 4: Wer zerstörte die Rennbahn? SUV-Spuren 2016, Reifenspuren bleiben Jahre; wie selten wandern die Steine (ca. ein Millionstel der Zeit)? Fakten prüfen. Cliffhanger auf neue Serie."
+ ],
+ "next_series_idea": "Danach: Brennender Krater von Darvaza (Feuer, seit 1971) oder Blood Falls Antarktis (rotes Eisen-Salzwasser, Mikroben). Bevorzugt mit Bezug zum deutschsprachigen Raum oder vertrautem Vergleich – Fakten vor dem Schreiben prüfen.",
+ "parts": [
+  {
+   "part": 1,
+   "yt_title": "Wer schiebt 300-Kilo-Felsen durchs Death Valley? 🪨 Wandernde Steine Teil 1",
+   "description": "Racetrack Playa, Death Valley (Kalifornien): Auf dem ausgetrockneten See ziehen Felsen bis etwa 320 kg Spuren von bis zu 460 m Länge. Erstmals beschrieben wurde das 1948. Forscher testeten Wirbelwinde, den Luftstrom eines Flugzeugpropellers und einen Kreis aus Pfählen: Ein Stein verließ ihn im folgenden Winter, ein anderer blieb. Erst im Dezember 2013 wurde die Bewegung direkt beobachtet (Norris u. a., PLOS ONE 2014). Teil 1 der Serie Wandernde Steine. Fotos der Steine: NASA Goddard.\n\nWas meinst du: Bleiben die Steine im Kreis der Pfähle? Ja oder nein? Schreib es in die Kommentare.\n\n#wanderndesteine #deathvalley #racetrackplaya #sailingstones #wüste #steine #shorts",
+   "tags": [
+    "Wandernde Steine",
+    "Death Valley",
+    "Racetrack Playa",
+    "Sailing Stones",
+    "Segelnde Steine",
+    "Kalifornien",
+    "Wüste",
+    "Rätsel",
+    "Steine"
+   ],
+   "voice": "NBqeXKdZHweef6y0B67V",
+   "voice_model": "eleven_v4",
+   "shots": [
+    {
+     "img": {
+      "nasa_id": "GSFC_20171208_Archive_e002004"
+     },
+     "text": "Wer schiebt sie?",
+     "key": "schiebt",
+     "say": "Felsen, bis zu dreihundert Kilo schwer, wandern allein durch die Wüste. Wer schiebt sie?",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[mysterious]",
+     "img2": {
+      "nasa_id": "GSFC_20171208_Archive_e002043"
+     }
+    },
+    {
+     "img": {
+      "nasa_id": "GSFC_20171208_Archive_e002005"
+     },
+     "text": "Nie gefilmt",
+     "key": "gefilmt",
+     "say": "Sie ziehen lange Spuren in den Boden. Doch über sechzig Jahre lang wird kein einziger dabei gefilmt.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[serious]",
+     "img2": {
+      "unsplash": "cracked dry lake bed"
+     }
+    },
+    {
+     "img": {
+      "unsplash": "soccer field aerial"
+     },
+     "text": "460 Meter weit",
+     "key": "vierhundertsechzig",
+     "say": "Manche Spur ist vierhundertsechzig Meter lang. Mehr als vier Fußballfelder.",
+     "motion": "pan_u",
+     "amount": 0.05,
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "death valley desert mountains"
+     },
+     "text": "Death Valley",
+     "key": "Death",
+     "say": "Im Death Valley, dem Tal des Todes, heißt dieser Ort nur: die Rennbahn.",
+     "motion": "pan_l",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "dust devil desert"
+     },
+     "text": "Wirbelwinde?",
+     "key": "Wirbelwinde",
+     "say": "Der erste Verdacht: Wirbelwinde.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "airplane propeller close up"
+     },
+     "text": "Test mit Propeller",
+     "key": "Flugzeug",
+     "say": "Forscher holen sogar ein Flugzeug. Sein Propeller bläst auf die Steine. Und auf nassem Boden rutschen sie wirklich.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true
+    },
+    {
+     "img": {
+      "unsplash": "storm bent palm trees wind"
+     },
+     "text": "Ein Orkan?",
+     "key": "Orkan",
+     "say": "Rätsel gelöst? Nein. Viele Steine bräuchten einen Orkan.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "unsplash": "wooden stakes in ground"
+     },
+     "text": "Die Falle",
+     "key": "Falle",
+     "say": "Also stellen zwei Forscher eine Falle. Sie schlagen Pfähle in den Boden, rund um die Steine.",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[mysterious]",
+     "img2": {
+      "nasa_id": "GSFC_20171208_Archive_e002023"
+     }
+    },
+    {
+     "img": {
+      "nasa_id": "GSFC_20171208_Archive_e002023"
+     },
+     "text": "Bleiben sie drin?",
+     "key": "drin",
+     "say": "Was meinst du: Bleiben sie drin?",
+     "motion": "pull",
+     "amount": 0.05,
+     "pause": 0.3,
+     "tag": "[curious]",
+     "img2": {
+      "nasa_id": "GSFC_20171208_Archive_e002043"
+     }
+    },
+    {
+     "img": {
+      "unsplash": "empty cracked desert ground"
+     },
+     "text": "Einer ist weg",
+     "key": "entkommen",
+     "say": "Im nächsten Winter ist einer entkommen. Der andere liegt noch da.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "unsplash": "two rocks desert"
+     },
+     "text": "Gleicher Wind",
+     "key": "Wind",
+     "say": "Derselbe Kreis. Derselbe Wind. Und doch wandert nur einer.",
+     "motion": "pan_r",
+     "amount": 0.05
+    },
+    {
+     "img": {
+      "unsplash": "satellite gps device"
+     },
+     "text": "Folgen für Teil 2",
+     "key": "Sender",
+     "say": "Jahre später legen Forscher Steine mit Sendern aus.",
+     "motion": "push",
+     "amount": 0.05,
+     "riser": true,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "frozen lake thin ice"
+     },
+     "text": "Sie bewegen sich",
+     "key": "Augen",
+     "say": "Und eines Morgens sehen zwei Männer es mit eigenen Augen.",
+     "motion": "pull",
+     "amount": 0.05,
+     "text_out": 0.5,
+     "no_split": true,
+     "tag": "[whispers]"
+    }
+   ]
+  }
+ ]
+}
