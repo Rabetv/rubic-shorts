@@ -252,7 +252,7 @@
     },
     {
      "img": {
-      "unsplash": "death valley salt flat"
+      "unsplash": "death valley dunes mountains landscape"
      },
      "text": "Death Valley",
      "key": "Death",
@@ -272,7 +272,10 @@
      "say": "Also legen Forscher fünfzehn eigene Steine aus, jeder mit Ortungsgerät.",
      "motion": "push",
      "amount": 0.05,
-     "tag": "[curious]"
+     "tag": "[curious]",
+     "img2": {
+      "unsplash": "boulder desert rock"
+     }
     },
     {
      "img": {
@@ -331,7 +334,7 @@
      "pause": 0.3,
      "tag": "[curious]",
      "img2": {
-      "unsplash": "frozen puddle ice"
+      "unsplash": "thin ice cracks close up"
      }
     },
     {
@@ -374,7 +377,8 @@
     },
     {
      "img": {
-      "unsplash": "cracked dry lake bed desert"
+      "nasa_id": "GSFC_20171208_Archive_e002005",
+      "fx": 0.2
      },
      "text": "Folgen für Teil 3",
      "key": "fehlt",
