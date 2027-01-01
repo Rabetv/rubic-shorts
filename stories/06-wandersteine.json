@@ -203,6 +203,189 @@
      "tag": "[whispers]"
     }
    ]
+  },
+  {
+   "part": 2,
+   "yt_title": "Warum wandern im Death Valley plötzlich 60 Felsen los? 🪨 Wandernde Steine Teil 2",
+   "description": "Racetrack Playa, Death Valley (Kalifornien): Am 20. Dezember 2013 setzten sich vor den Augen von Richard und James Norris über 60 Steine in Bewegung. Auf dem flachen Wasser lag nur 3 bis 6 mm dünnes Eis. Es zerbrach gegen Mittag in große Platten, leichter Wind von etwa 4 bis 5 m/s trieb sie gegen die Steine, die mit 2 bis 5 Metern pro Minute über den nassen Schlamm rutschten (Norris u. a., PLOS ONE 2014). Teil 2 der Serie Wandernde Steine. Fotos der Steine: NASA Goddard.\n\nWas lebt seit 50.000 Jahren im Kristall? https://youtube.com/shorts/voSX_m4QiNw\n\nHättest du gedacht, dass so dünnes Eis Felsen schiebt? Ja oder nein? Schreib es in die Kommentare.\n\n#wanderndesteine #deathvalley #racetrackplaya #sailingstones #eis #steine #shorts",
+   "tags": [
+    "Wandernde Steine",
+    "Death Valley",
+    "Racetrack Playa",
+    "Sailing Stones",
+    "Segelnde Steine",
+    "Eis",
+    "Kalifornien",
+    "Wüste",
+    "Steine"
+   ],
+   "voice": "NBqeXKdZHweef6y0B67V",
+   "voice_model": "eleven_v4",
+   "shots": [
+    {
+     "img": {
+      "nasa_id": "GSFC_20171208_Archive_e002043"
+     },
+     "text": "60 Felsen wandern",
+     "key": "Felsen",
+     "say": "Sechzig Felsen rutschen plötzlich los, vor den Augen zweier Männer. Was schiebt sie?",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[mysterious]",
+     "img2": {
+      "nasa_id": "GSFC_20171208_Archive_e002004"
+     }
+    },
+    {
+     "img": {
+      "nasa_id": "GSFC_20171208_Archive_e002023"
+     },
+     "text": "Es knackt",
+     "key": "knackt",
+     "say": "Überall knackt und knistert es. Dabei weht nur ein leichter Wind.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[serious]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "death valley salt flat"
+     },
+     "text": "Death Valley",
+     "key": "Death",
+     "say": "Jahrzehntelang hat niemand die wandernden Steine im Death Valley in Bewegung gesehen.",
+     "motion": "pan_l",
+     "amount": 0.05,
+     "img2": {
+      "nasa_id": "GSFC_20171208_Archive_e002005"
+     }
+    },
+    {
+     "img": {
+      "unsplash": "limestone boulder rock"
+     },
+     "text": "15 Steine mit GPS",
+     "key": "fünfzehn",
+     "say": "Also legen Forscher fünfzehn eigene Steine aus. In jedem steckt ein Ortungsgerät.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[curious]"
+    },
+    {
+     "img": {
+      "unsplash": "desert night stars mountains"
+     },
+     "text": "Zwei Jahre warten",
+     "key": "Jahre",
+     "say": "Dann warten sie. Rund zwei Jahre lang.",
+     "motion": "pan_u",
+     "amount": 0.05,
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "flooded salt flat reflection"
+     },
+     "text": "Wasser in der Wüste",
+     "key": "Wasser",
+     "say": "Im Dezember zweitausenddreizehn steht die trockene Ebene plötzlich unter Wasser. Nur sieben Zentimeter tief.",
+     "motion": "pan_r",
+     "amount": 0.05,
+     "hit": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "unsplash": "thin ice sheet on water"
+     },
+     "text": "Dünn wie Glas",
+     "key": "Fensterscheibe",
+     "say": "Und nachts friert es. Eis, so dünn wie eine Fensterscheibe.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[mysterious]"
+    },
+    {
+     "img": {
+      "unsplash": "ice floes frozen lake"
+     },
+     "text": "Hebt es sie an?",
+     "key": "Hebt",
+     "say": "Hebt das Eis die Felsen an? Nein. Dafür ist es viel zu dünn.",
+     "motion": "push",
+     "amount": 0.05,
+     "tag": "[serious]"
+    },
+    {
+     "img": {
+      "nasa_id": "GSFC_20171208_Archive_e002004"
+     },
+     "text": "Ja oder nein?",
+     "key": "schieben",
+     "say": "Kann so dünnes Eis Felsen schieben? Ja oder nein?",
+     "motion": "pull",
+     "amount": 0.05,
+     "pause": 0.3,
+     "tag": "[curious]",
+     "img2": {
+      "unsplash": "frozen puddle ice"
+     }
+    },
+    {
+     "img": {
+      "unsplash": "broken ice plates lake"
+     },
+     "text": "Ja!",
+     "key": "Ja",
+     "say": "Ja! Gegen Mittag bricht es in große Platten. Der Wind schiebt das Eis, und das Eis schiebt die Steine.",
+     "motion": "push",
+     "amount": 0.05,
+     "hit": true,
+     "riser": true,
+     "tag": "[dramatically]"
+    },
+    {
+     "img": {
+      "nasa_id": "GSFC_20171208_Archive_e002005"
+     },
+     "text": "Kaum zu sehen",
+     "key": "Minute",
+     "say": "Nur wenige Meter pro Minute. Aus der Ferne merkt man fast nichts.",
+     "motion": "pan_l",
+     "amount": 0.05,
+     "tag": "[serious]",
+     "no_split": true
+    },
+    {
+     "img": {
+      "unsplash": "muddy water surface"
+     },
+     "text": "Die Spur bleibt",
+     "key": "Spur",
+     "say": "Dann verschwindet das Wasser. Zurück bleibt nur die Spur im Schlamm.",
+     "motion": "push",
+     "amount": 0.05,
+     "img2": {
+      "nasa_id": "GSFC_20171208_Archive_e002043"
+     }
+    },
+    {
+     "img": {
+      "unsplash": "cracked dry lake bed desert"
+     },
+     "text": "Folgen für Teil 3",
+     "key": "fehlt",
+     "say": "Doch am Ende mancher Spur fehlt der Stein. Gestohlen?",
+     "motion": "pull",
+     "amount": 0.05,
+     "text_out": 0.5,
+     "no_split": true,
+     "tag": "[whispers]"
+    }
+   ]
   }
  ]
 }
