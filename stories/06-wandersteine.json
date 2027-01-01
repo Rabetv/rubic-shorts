@@ -256,7 +256,7 @@
      },
      "text": "Death Valley",
      "key": "Death",
-     "say": "Jahrzehntelang hat niemand die wandernden Steine im Death Valley in Bewegung gesehen.",
+     "say": "Jahrzehntelang sah im Death Valley niemand die Steine wandern.",
      "motion": "pan_l",
      "amount": 0.05,
      "img2": {
@@ -269,7 +269,7 @@
      },
      "text": "15 Steine mit GPS",
      "key": "fünfzehn",
-     "say": "Also legen Forscher fünfzehn eigene Steine aus. In jedem steckt ein Ortungsgerät.",
+     "say": "Also legen Forscher fünfzehn eigene Steine aus, jeder mit Ortungsgerät.",
      "motion": "push",
      "amount": 0.05,
      "tag": "[curious]"
@@ -291,7 +291,7 @@
      },
      "text": "Wasser in der Wüste",
      "key": "Wasser",
-     "say": "Im Dezember zweitausenddreizehn steht die trockene Ebene plötzlich unter Wasser. Nur sieben Zentimeter tief.",
+     "say": "Im Dezember zweitausenddreizehn steht die trockene Ebene plötzlich unter Wasser.",
      "motion": "pan_r",
      "amount": 0.05,
      "hit": true,
@@ -365,7 +365,7 @@
      },
      "text": "Die Spur bleibt",
      "key": "Spur",
-     "say": "Dann verschwindet das Wasser. Zurück bleibt nur die Spur im Schlamm.",
+     "say": "Dann trocknet alles. Nur die Spur im Schlamm bleibt.",
      "motion": "push",
      "amount": 0.05,
      "img2": {
