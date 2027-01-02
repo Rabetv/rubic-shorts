@@ -41,6 +41,7 @@ Quelle: eigene Abrufe + YouTube-Retention-Report 29.10. (erste 16 h: T5 411 Aufr
 - 28.12.: Naica 3 („Warum brauchen diese Kristalle eine Million Jahre?“) 467 Aufrufe/2 Likes nach 2,5 Tagen vs. Naica 2 1.122 → Zeit-Rekord zieht weniger als die Hälfte von Lebensgefahr + Paradox; trotzdem besser als frühere dritte Teile (Donnerstein 3: 169, Moldavit 3: 208), nur Blitzglas 3 (735) lag höher.
 - 01.01.: Naica 4 („Was lebt seit 50.000 Jahren in diesem Kristall?“) 617 Aufrufe/3 Likes nach 3,5 Tagen → bester vierter Teil bisher (Moldavit 4: 554), über Naica 3 (466), unter Naica 2 (1.126). Leben/Gefahr im Titel zieht mehr als Messrekorde; Serie Naica nach 4 Teilen ~2.470 = beste Serie. End-Abo-Satz: Reichweite nicht gebremst, Urteil zu Dranbleiben/Abos braucht noch die Werte aus YouTube Studio.
 - YouTube-Blog (Abruf 01.01.2027): „Shorts series“ wird seit 23.09.2026 schrittweise ausgerollt (Shorts in Staffeln/Folgen mit Abspielen der Reihe nach, https://blog.youtube/news-and-events/made-on-youtube-creators-shorts-series-tv-features/) → in YouTube Studio prüfen, ob verfügbar, dann Serien dort anlegen. KI-Label (27.05.2026, https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/): Pflicht bei fotorealistischem KI-Material; Label allein ändert Empfehlungen nicht; KI-Stimmen werden im Beitrag nicht erwähnt.
+- YouTube-Analyse Naica 5 (02.01., erste 22 h): 1.095 Aufrufe (typisch 190–490), 359 engagierte (80–170), aber Dranbleiben 31,27 % (typisch 38,6–40,0 %), Ø 22 s = 40,16 % (typisch 55,0–63,7 %), 1 Like, 1 Kommentar (eigener). Titel/Thema zieht stark, auch als Finale. Vermutung aus dem Skript (Kurve fehlt noch): Shot 2 beantwortet die Hook-Frage sofort („Warum?“ → „Weil das Wasser zurückkam“), danach fehlt der Grund zum Bleiben; dazu ein allgemeines Kristallbild statt eines sichtbaren Rätsels. Naica 2 hielt die Auflösung länger zurück. Kurve ab 03.01. prüfen: Abfall direkt nach Shot 2?
 - Datenbasis noch klein – Tendenzen, keine festen Regeln.
 
 ## Verlauf (Stand-Abrufe)
@@ -116,3 +117,4 @@ Quelle: eigene Abrufe + YouTube-Retention-Report 29.10. (erste 16 h: T5 411 Aufr
 | 2027-01-01 | Naica 2 | 61 s | 1126 (10 Tage) | 5 | 1 |
 | 2027-01-01 | Naica 3 | 60 s | 466 (7 Tage) | 2 | 1 |
 | 2027-01-01 | Naica 4 | 56 s | 617 (3,5 Tage) | 3 | 1 |
+| 2027-01-02 | Naica 5 | 57 s | 1095 (22 h) | 1 | 1 |
